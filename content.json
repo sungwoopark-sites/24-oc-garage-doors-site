@@ -1,0 +1,100 @@
+{
+  "business_name": "Orange County Garage Doors",
+  "dba": "24 OC Garage Doors",
+  "phone": "714-464-2881",
+  "phone_alt": "888-615-4787",
+  "email": null,
+  "address": "Tustin, CA 92780",
+  "city": "Tustin",
+  "state": "CA",
+  "zip": "92780",
+  "hours": "24 hours, 7 days a week, 365 days a year",
+  "established": "2010",
+  "years_in_business": "15+",
+  "license_insured": true,
+  "tagline": "The Number 1 Garage Door and Gate Specialist in the U.S.",
+  "about_text": "We are a leading, family-owned garage door company based in Tustin, serving all of Orange County. We offer premium goods and services to residential and business clients. We are the premier company for high-quality 24-hour garage door repair, installation, affordable products, and accessories. We have been in the business for over 15 years and have earned the trust of homeowners and business owners by delivering quality service at a reasonable price.",
+  "services": [
+    {
+      "name": "Garage Door Repair",
+      "description": "24-hour emergency garage door repair covering every major city in Orange County. Our team of skilled servicemen is ready to take your call. Do not compromise on safety and security!"
+    },
+    {
+      "name": "Broken Spring Replacement",
+      "description": "We have over 15 years of valuable experience replacing broken springs. We offer 15+ different sizes of both torsion and extension springs, including +25K cycle upgraded lifetime warranty springs."
+    },
+    {
+      "name": "Garage Door Installation",
+      "description": "Full garage door installation in Orange County. Whether you need a fresh upgrade or a brand new door, we offer premium goods at a reasonable price."
+    },
+    {
+      "name": "Automatic Opener Installation",
+      "description": "We offer many garage door openers to meet all individual requirements. From chain drive openers to jackshaft openers, belt drives, or screw drives, our experts are here to guide you."
+    },
+    {
+      "name": "Off Track Repair",
+      "description": "Professional off-track garage door repair service. Our technicians are highly skilled with many years of experience to get your door back on track fast."
+    },
+    {
+      "name": "Electric Driveway Gate Service",
+      "description": "Electric driveway gate repair and installation. We service all types of automatic gates throughout Orange County."
+    },
+    {
+      "name": "Commercial Doors",
+      "description": "Commercial garage door installation and repair for business clients throughout Orange County. We serve residential and business clients alike."
+    },
+    {
+      "name": "Iron Gates / Fence Installation",
+      "description": "Iron works, fence, and gate installation. Premium iron gate installation services for your home or business."
+    },
+    {
+      "name": "Garage Door Tune-Up",
+      "description": "A garage door tune-up is a quick and easy way to ensure your garage door is working correctly. During a tune-up, skilled technicians assess all moving parts, hinges, tracks, and rollers."
+    },
+    {
+      "name": "Water Seal & Molding Replacement",
+      "description": "Professional water seal and molding replacement to protect your garage from weather and maintain the integrity of your door system."
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "I've been a customer of OCGD for several years because their customer service is top-notch, and they know exactly what needs to be done and how to do it well. Today I called and within a couple of hours, Jay came out because my GD wouldn't shut. Jay immediately identified the issues, had all the parts in his truck, and repaired them. Then, he did a full inspection and ensured the system worked well. He was thorough in his explanation and was kind and enthusiastic. I appreciate his work ethic and knowledge of his field.",
+      "reviewer": null,
+      "source": "From original website"
+    }
+  ],
+  "team_members": [],
+  "social_links": {},
+  "service_area": [
+    "Tustin", "Irvine", "Anaheim", "Huntington Beach", "Costa Mesa", "Newport Beach",
+    "Mission Viejo", "Lake Forest", "Laguna Hills", "Laguna Niguel", "Laguna Beach",
+    "Dana Point", "San Clemente", "Rancho Santa Margarita", "Aliso Viejo", "Ladera Ranch",
+    "Fullerton", "Brea", "La Habra", "Placentia", "Buena Park", "Anaheim Hills",
+    "Garden Grove", "Fountain Valley", "La Palma", "Cypress", "Chino Hills",
+    "Corona del Mar", "Coto de Caza", "Long Beach"
+  ],
+  "brand_colors": {
+    "primary": "#1a2744",
+    "secondary": "#f97316",
+    "accent": "#ffffff",
+    "background": "#f8f9fa"
+  },
+  "copyright": "© 2010-2024 Orange County Garage Doors, Inc.",
+  "original_url": "https://www.24ocgaragedoors.com",
+  "images_downloaded": [
+    "assets/images/logo.png",
+    "assets/images/hero-garage-door.jpg",
+    "assets/images/spring-repair.jpg",
+    "assets/images/opener-installation.png",
+    "assets/images/technician-icon.png",
+    "assets/images/garage-door-1.jpg",
+    "assets/images/garage-door-2.jpg",
+    "assets/images/google-reviews.png",
+    "assets/images/iron-gate.jpg",
+    "assets/images/commercial-door.jpg",
+    "assets/images/garage-door-3.jpg",
+    "assets/images/garage-door-4.jpg",
+    "assets/images/garage-bg.jpg"
+  ],
+  "scraping_notes": "Wix Thunderbolt site - JavaScript-rendered content not accessible via WebFetch. All content extracted from raw HTML source via grep/python. Phone numbers, business name, about text, services, and one testimonial successfully extracted. No email address found anywhere on the site. No physical street address (only city/zip: Tustin, CA 92780). Image URLs extracted from wixstatic CDN and downloaded directly."
+}
